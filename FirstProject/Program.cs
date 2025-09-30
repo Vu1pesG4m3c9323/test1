@@ -13,9 +13,16 @@ namespace FirstProject
 
 
             string name;
+            string lastname;
             Console.WriteLine("Введите имя:");
             name = Console.ReadLine();
-            Console.WriteLine("Hello {0}", name);
+            Console.WriteLine("Введите фамилия:");
+            lastname = Console.ReadLine();
+            
+            Console.WriteLine("Hello {0} {1}", name, lastname);
+
+
+
             Console.ReadLine();
         }
     }
